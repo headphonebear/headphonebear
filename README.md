@@ -7,7 +7,7 @@
 - 📫 Here.
 - 😄 Pronouns: Bear. Haha, he, him. 
 - ⚡ Fun fact: I very much like Brian Eno.
-- 🐻 Please visit me here: (https://headphonebear.de/software/)
+- 🐻 Please visit me here: https://headphonebear.de/software/
 
 <!---
 headphonebear/headphonebear is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
